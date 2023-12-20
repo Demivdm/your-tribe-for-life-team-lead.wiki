@@ -9,3 +9,5 @@ tips
 
 tops:
 goed gedocumenteerd
+
+https://github.com/DamianR2004/look-and-feel-corporate-identity/issues/6#event-11252042595
